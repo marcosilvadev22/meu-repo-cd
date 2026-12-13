@@ -52,7 +52,7 @@ meu-repo-cd/
 1. Clone o repositório e entre na pasta da unidade:
 
    ```bash
-   git clone <url-do-repositorio>
+   git clone https://github.com/marcosilvadev22/meu-repo-cd
    cd meu-repo-cd/unidade-2
    ```
 
